@@ -1,0 +1,14 @@
+# Скрипт сборки и готовые архивы
+build_release.py
+*.zip
+
+# Локальный конфиг с IP
+host/config.json
+
+# Скомпилированные файлы в виртуалке
+guest/XboxReceiver.exe
+guest/vJoyInterface.dll
+
+# Кэш Python
+__pycache__/
+*.pyc
